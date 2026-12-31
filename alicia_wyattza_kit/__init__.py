@@ -1,0 +1,6 @@
+"""alicia-wyattza-kit: Summarize numeric CSV columns (n / min / max / mean)."""
+
+from .core import AliciaWyattzaTool
+
+__version__ = "0.2.0"
+__all__ = ["AliciaWyattzaTool", "__version__"]
